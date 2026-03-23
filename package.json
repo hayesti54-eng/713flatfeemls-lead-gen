@@ -1,0 +1,14 @@
+{
+  "name": "713flatfeemls-lead-gen",
+  "version": "1.0.0",
+  "description": "Real Estate Lead Gen System — 713FlatFeeMLS Houston",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}

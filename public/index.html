@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's Your Houston Home Worth? | 713FlatFeeMLS</title>
+  <meta name="description" content="Get a free, accurate home valuation in minutes. 713FlatFeeMLS helps Houston homeowners and buyers navigate the market — flat fee MLS listings and cash offers available." />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Free Houston Home Valuation | 713FlatFeeMLS" />
+  <meta property="og:description" content="Find out what your Houston home is worth in minutes. No obligation." />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://713flatfeemls.netlify.app" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
+</head>
+<body>
+
+  <!-- ── NAV ──────────────────────────────────────────────────── -->
+  <nav>
+    <div class="container nav-inner">
+      <div class="nav-logo">713<span>FlatFeeMLS</span></div>
+      <a class="nav-phone" href="tel:7135556150">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92l-.08 2z"/></svg>
+        (713) 555-6150
+      </a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="container hero-grid">
+
+      <!-- Left: Copy -->
+      <div class="hero-copy">
+        <div class="hero-badge">Houston Real Estate</div>
+        <h1>What's Your<br /><span class="gold">Houston Home</span><br />Worth?</h1>
+        <p>Get a free, no-obligation home valuation in minutes. Our local experts analyze your neighborhood, comps, and market trends to give you an accurate number.</p>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">$0</div>
+            <div class="hero-stat-label">Flat Fee MLS</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">48hr</div>
+            <div class="hero-stat-label">Cash Offers</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">500+</div>
+            <div class="hero-stat-label">Houston Deals</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Lead Form -->
+      <div class="form-card">
+        <h3>Get Your Free Home Valuation</h3>
+        <p class="form-subtitle">Takes 60 seconds &bull; No spam &bull; No obligation</p>
+
+        <form id="lead-form" novalidate>
+
+          <!-- Buyer Stage -->
+          <div class="form-group">
+            <label>I am a&hellip;</label>
+            <div class="stage-toggle">
+              <button type="button" class="stage-btn active" data-stage="browsing">🔍 Just Browsing</button>
+              <button type="button" class="stage-btn"        data-stage="ready">🏡 Ready to Buy/Sell</button>
+            </div>
+            <input type="hidden" id="lead-stage" name="stage" value="browsing" />
+          </div>
+
+          <!-- Name -->
+          <div class="form-group">
+            <label for="lead-name">Full Name</label>
+            <input type="text" id="lead-name" name="name" placeholder="Jane Smith" autocomplete="name" />
+            <span class="field-error" id="lead-name-error"></span>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="lead-email">Email Address</label>
+            <input type="email" id="lead-email" name="email" placeholder="jane@example.com" autocomplete="email" />
+            <span class="field-error" id="lead-email-error"></span>
+          </div>
+
+          <!-- Phone -->
+          <div class="form-group">
+            <label for="lead-phone">Phone Number</label>
+            <input type="tel" id="lead-phone" name="phone" placeholder="(713) 555-0000" autocomplete="tel" />
+            <span class="field-error" id="lead-phone-error"></span>
+          </div>
+
+          <!-- Address -->
+          <div class="form-group">
+            <label for="lead-address">Property Address <span style="color:var(--gray-mid);font-weight:400;">(optional)</span></label>
+            <input type="text" id="lead-address" name="address" placeholder="123 Main St, Houston, TX" autocomplete="street-address" />
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="btn-submit" id="submit-btn">
+            <div class="spinner"></div>
+            <span class="btn-text">Get My Free Valuation &rarr;</span>
+          </button>
+
+          <!-- Feedback -->
+          <div class="form-feedback" id="form-feedback"></div>
+
+          <p class="form-disclaimer">
+            🔒 Your info is private. We never sell your data.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ──────────────────────────────────────────── -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-label">Simple Process</div>
+      <h2 class="section-heading">How It Works</h2>
+      <p class="section-sub">From form submit to a verified valuation in three easy steps — no realtor pressure, no gimmicks.</p>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Submit Your Info</h3>
+          <p>Fill out the short form above with your name, contact info, and Houston property address. Takes under 60 seconds.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>We Analyze Your Market</h3>
+          <p>Our team pulls recent comps, neighborhood trends, and live MLS data to build your personalized report.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Get Your Valuation</h3>
+          <p>Receive your free home valuation report. If you're ready to move, we'll walk you through Flat Fee MLS or a cash offer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY 713 ────────────────────────────────────────────────── -->
+  <section class="why-section">
+    <div class="container">
+      <div class="section-label">Why 713FlatFeeMLS</div>
+      <h2 class="section-heading" style="color:var(--white);">Two Ways We Help Houston<br/><span class="gold">Homeowners Win</span></h2>
+      <p class="section-sub">Whether you want to list on the MLS for a flat fee or get a fast cash offer, we have a path for you.</p>
+
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <div class="benefit-icon">💰</div>
+          <div>
+            <h4>Flat Fee MLS Listing</h4>
+            <p>List your home on the MLS for a fraction of traditional commission. You keep more equity.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">⚡</div>
+          <div>
+            <h4>Cash Offer in 48 Hours</h4>
+            <p>Need to sell fast? Get a no-obligation cash offer within 48 hours. Close on your timeline.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">📍</div>
+          <div>
+            <h4>Houston Market Experts</h4>
+            <p>We live and work in the Houston market. From The Heights to Sugar Land, we know every zip code.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🔒</div>
+          <div>
+            <h4>No Pressure. No Obligation.</h4>
+            <p>Your valuation is 100% free. We don't chase you down or share your info with third parties.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">📊</div>
+          <div>
+            <h4>Real Comps. Real Data.</h4>
+            <p>We pull live MLS data, neighborhood sales, and trend reports — not automated Zestimate guesses.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🤝</div>
+          <div>
+            <h4>Buyer Connections</h4>
+            <p>Actively buying in Houston? We connect you with properties before they hit the public market.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEIGHBORHOODS ──────────────────────────────────────────── -->
+  <section class="neighborhoods">
+    <div class="container">
+      <div class="section-label">Coverage Area</div>
+      <h2 class="section-heading">We Cover All of Houston</h2>
+      <p class="section-sub">Click your neighborhood to auto-fill your address in the form above.</p>
+
+      <div class="hood-grid">
+        <div class="hood-card" data-hood="The Heights">The Heights</div>
+        <div class="hood-card" data-hood="Montrose">Montrose</div>
+        <div class="hood-card" data-hood="River Oaks">River Oaks</div>
+        <div class="hood-card" data-hood="Memorial">Memorial</div>
+        <div class="hood-card" data-hood="Midtown">Midtown</div>
+        <div class="hood-card" data-hood="Energy Corridor">Energy Corridor</div>
+        <div class="hood-card" data-hood="Katy">Katy</div>
+        <div class="hood-card" data-hood="Sugar Land">Sugar Land</div>
+        <div class="hood-card" data-hood="Pearland">Pearland</div>
+        <div class="hood-card" data-hood="Spring">Spring</div>
+        <div class="hood-card" data-hood="The Woodlands">The Woodlands</div>
+        <div class="hood-card" data-hood="Cypress">Cypress</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BAR ────────────────────────────────────────────────── -->
+  <section class="cta-bar">
+    <div class="container cta-bar-inner">
+      <div>
+        <h2>Ready for a Cash Offer?</h2>
+        <p>Skip the listing, skip the showings. Close in as little as 7 days.</p>
+      </div>
+      <a href="tel:7135556150" class="btn-dark">📞 Call (713) 555-6150</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">713<span>FlatFeeMLS</span></div>
+          <p class="footer-desc">Houston's flat fee MLS listing and cash offer specialists. Helping buyers and sellers keep more of their money since day one.</p>
+        </div>
+        <div>
+          <div class="footer-heading">Services</div>
+          <ul class="footer-links">
+            <li><a href="#">Flat Fee MLS Listing</a></li>
+            <li><a href="#">Cash Offer</a></li>
+            <li><a href="#">Home Valuation</a></li>
+            <li><a href="#">Buyer Representation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:7135556150">(713) 555-6150</a></li>
+            <li><a href="mailto:ty@713flatfeemls.com">ty@713flatfeemls.com</a></li>
+            <li><a href="#">Houston, TX</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 713FlatFeeMLS. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── TYPEBOT CHATBOT ─────────────────────────────────────────── -->
+  <script type="module">
+    import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0.3/dist/web.js';
+    Typebot.initBubble({
+      typebot: 'cmn2i9rvm000404i5sbrxyb6d',
+      theme: {
+        button: {
+          backgroundColor: '#C9A84C',
+          iconColor:        '#0A1628',
+        },
+        chatWindow: {
+          backgroundColor: '#fff',
+        },
+      },
+      previewMessage: {
+        message: '👋 Want help finding your home value?',
+        autoShowDelay: 5000,
+        avatarUrl: '',
+      },
+    });
+  </script>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

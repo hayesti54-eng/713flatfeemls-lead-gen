@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You're All Set! | 713FlatFeeMLS</title>
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .ty-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--off-white);
+      padding: 4rem 1.5rem;
+    }
+    .ty-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2.5rem;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      border-top: 4px solid var(--gold);
+    }
+    .ty-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1.25rem;
+      display: block;
+    }
+    .ty-card h1 {
+      font-size: 1.9rem;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+    }
+    .ty-card .ty-lead {
+      font-size: 1.05rem;
+      color: var(--gray-dark);
+      margin-bottom: 0.5rem;
+    }
+    .ty-stage-msg {
+      font-size: 0.95rem;
+      color: var(--green);
+      font-weight: 600;
+      background: #EBF8EF;
+      border: 1px solid #B7E4C7;
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+      margin: 1.25rem 0;
+    }
+    .ty-next {
+      margin-top: 1.5rem;
+      border-top: 1px solid var(--gray-light);
+      padding-top: 1.5rem;
+    }
+    .ty-next h3 {
+      font-size: 1rem;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .ty-steps {
+      list-style: none;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .ty-steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: var(--gray-dark);
+    }
+    .ty-steps li .check {
+      color: var(--green);
+      font-size: 1rem;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+    .ty-actions {
+      display: flex;
+      gap: 1rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background var(--transition), transform var(--transition);
+      display: inline-block;
+    }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .btn-outline {
+      border: 1.5px solid var(--navy);
+      color: var(--navy);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background var(--transition), transform var(--transition);
+      display: inline-block;
+    }
+    .btn-outline:hover { background: var(--navy); color: var(--white); transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="container nav-inner">
+      <div class="nav-logo">713<span>FlatFeeMLS</span></div>
+      <a class="nav-phone" href="tel:7135556150">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92l-.08 2z"/></svg>
+        (713) 555-6150
+      </a>
+    </div>
+  </nav>
+
+  <!-- THANK YOU CARD -->
+  <main class="ty-main">
+    <div class="ty-card">
+      <span class="ty-icon">🏡</span>
+      <h1>You're All Set!</h1>
+      <p class="ty-lead">Thanks for reaching out to <strong>713FlatFeeMLS</strong>. We received your request.</p>
+
+      <div class="ty-stage-msg" id="thank-you-stage-msg">
+        We'll be in touch shortly with your home valuation.
+      </div>
+
+      <div class="ty-next">
+        <h3>What happens next:</h3>
+        <ul class="ty-steps">
+          <li><span class="check">✓</span> You'll receive a confirmation email within 5 minutes</li>
+          <li><span class="check">✓</span> A 713FlatFeeMLS agent will review your property details</li>
+          <li><span class="check">✓</span> Expect your personalized Houston market report within 24 hours</li>
+          <li><span class="check">✓</span> We'll follow up to walk you through your options — no pressure</li>
+        </ul>
+      </div>
+
+      <div class="ty-actions">
+        <a href="/" class="btn-gold">← Back to Home</a>
+        <a href="tel:7135556150" class="btn-outline">📞 Call Us Now</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 713FlatFeeMLS. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
